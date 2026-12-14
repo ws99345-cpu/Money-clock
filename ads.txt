@@ -1,0 +1,8 @@
+# ads.txt — Google AdSense 승인 후 사용
+#
+# ★ 아래 pub-XXXXXXXXXXXXXXXX 을 본인 애드센스 게시자 ID로 바꾸세요.
+#   애드센스 > 계정 > 계정 정보 에서 "게시자 ID" 확인 (ca-pub-... 에서 ca- 를 뺀 pub-... 형식)
+#   예: 게시자 ID가 ca-pub-1234567890123456 이면 → pub-1234567890123456
+#
+# 이 파일은 https://내도메인/ads.txt 로 접근되어야 합니다.
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
