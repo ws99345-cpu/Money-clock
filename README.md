@@ -150,9 +150,9 @@ node test/browser.test.js
 
 ### ⓐ 도메인 — `example.com` 을 내 주소로 (총 8곳)
 
-> **현재 상태: 완료.** 이 배포본은 GitHub Pages `https://ws99345-cpu.github.io/money-clock/` 주소로 아래 8곳·`robots.txt`·`sitemap.xml`의 도메인을 모두 교체해 두었습니다. 다른 도메인으로 옮길 때만 아래 표를 참고해 다시 바꾸면 됩니다.
+> **현재 상태: 완료.** 이 배포본은 GitHub Pages `https://ws99345-cpu.github.io/Money-clock/` 주소로 아래 8곳·`robots.txt`·`sitemap.xml`의 도메인을 모두 교체해 두었습니다. 다른 도메인으로 옮길 때만 아래 표를 참고해 다시 바꾸면 됩니다.
 
-`index.html` 안에서 `ws99345-cpu.github.io/money-clock` 을 검색해 모두 교체:
+`index.html` 안에서 `ws99345-cpu.github.io/Money-clock` 을 검색해 모두 교체:
 
 | 위치 | 내용 |
 |---|---|

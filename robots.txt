@@ -11,4 +11,4 @@ Disallow: /test/
 User-agent: Mediapartners-Google
 Allow: /
 
-Sitemap: https://ws99345-cpu.github.io/money-clock/sitemap.xml
+Sitemap: https://ws99345-cpu.github.io/Money-clock/sitemap.xml
