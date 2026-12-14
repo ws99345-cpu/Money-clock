@@ -122,7 +122,12 @@ node test/browser.test.js
 
 ---
 
-## 5. Cloudflare Pages로 무료 배포 (HTTPS + 전 세계 CDN)
+## 5. 배포 — 현재는 Vercel `https://money-clock-seven.vercel.app/`
+
+> **현재 배포본**: Vercel 프로젝트 `money-clock`, 저장소 `ws99345-cpu/Money-clock`의 `main` 브랜치와 연결됨. `main`에 푸시하면 Vercel이 자동으로 프로덕션 배포합니다.
+> 프로젝트 설정: Framework Preset **Other**, Build Command **비움**, Output Directory **`.` (루트)**, Install Command **비움**. 정적 파일만 있으므로 빌드 단계가 없습니다.
+
+### 대안 — Cloudflare Pages로 무료 배포 (HTTPS + 전 세계 CDN)
 
 1. `dash.cloudflare.com` 접속 → 로그인 (없으면 가입, 무료)
 2. 왼쪽 메뉴 **Workers & Pages** → **Create** → **Pages** 탭 → **Connect to Git**
@@ -150,9 +155,9 @@ node test/browser.test.js
 
 ### ⓐ 도메인 — `example.com` 을 내 주소로 (총 8곳)
 
-> **현재 상태: 완료.** 이 배포본은 GitHub Pages `https://ws99345-cpu.github.io/Money-clock/` 주소로 아래 8곳·`robots.txt`·`sitemap.xml`의 도메인을 모두 교체해 두었습니다. 다른 도메인으로 옮길 때만 아래 표를 참고해 다시 바꾸면 됩니다.
+> **현재 상태: 완료.** 이 배포본은 Vercel `https://money-clock-seven.vercel.app/` 주소로 아래 8곳·`robots.txt`·`sitemap.xml`의 도메인을 모두 교체해 두었습니다. 다른 도메인으로 옮길 때만 아래 표를 참고해 다시 바꾸면 됩니다.
 
-`index.html` 안에서 `ws99345-cpu.github.io/Money-clock` 을 검색해 모두 교체:
+`index.html` 안에서 `money-clock-seven.vercel.app` 을 검색해 모두 교체:
 
 | 위치 | 내용 |
 |---|---|
